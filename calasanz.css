@@ -1,6 +1,17 @@
+/*Selector de etiquetas*/
 h1{
     color:red;
 }
 h2{
     color:blue;
+}
+
+/*Selector de clase*/
+.oscuro{
+    background-color: black;
+    color: white;
+}
+/*Selector de ID*/
+#biografia {
+    background-color: gray;
 }
